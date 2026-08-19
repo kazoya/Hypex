@@ -28,6 +28,11 @@ export const siteConfig = {
   hoursAr: "ساعات الدوام الداخلي غير منشورة على الموقع",
   addressAr: "الأردن",
   promiseAr: "ليبل خاص للتصدير لا يُطبع إلا بعد اعتماد التصدير",
+  engine: "تصدير وليبل خاص",
+  gap: "الموقع غني بالأصناف. طلب التصدير والليبل الخاص ما زال نموذجاً عاماً.",
+  industry: "منظفات وعناية منزلية منذ 1980",
+  hero: "المستورد يريد ليبل باسمه ومواصفة بلده. المنصة تجهّز الملف وأنت تعتمد الشحنة",
+  websiteHost: "hypex.com.jo",
   developer: { nameAr: "م. صهيب الصالح", phone: "962787523192", prefill: "Hypex" },
 } as const;
 export function getDiscoveryFormUrl(): string { return readPublic("NEXT_PUBLIC_DISCOVERY_FORM_URL"); }
